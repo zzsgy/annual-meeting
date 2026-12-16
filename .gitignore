@@ -1,0 +1,44 @@
+# Local Python dependencies and caches
+.deps/
+.qa/
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+
+# Activity data: attendee names/photos, Wi-Fi settings, music and backups
+data/
+uploads/
+demo-data/
+*-data/
+backups/
+*.sqlite*
+*.db
+*.db-*
+
+# Generated builds, UI test data, screenshots and local reports
+/build/
+/build-*/
+/dist/
+/dist-*/
+/qa-output/
+/qa-output-*/
+*.spec
+*.zip
+*.exe
+*.dll
+*.pyd
+*.log
+*-Windows.sha256.txt
+
+# Local credentials and editor state
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
